@@ -1,0 +1,5 @@
+{
+  "name": "AdVision AI Studio",
+  "description": "An AI-powered pipeline that transforms simple ad text into professional visual banners using Gemini Pro and Gemini Image.",
+  "requestFramePermissions": []
+}
